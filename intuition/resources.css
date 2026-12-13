@@ -1,0 +1,32 @@
+/* Resource pages and standalone practice game; existing site styles are unchanged. */
+.eyebrow{color:var(--gold);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin:0 0 8px}
+.resource-grid{display:grid;gap:16px;margin-top:22px}
+.resource-grid .card{margin-top:0}
+.resource-grid h2 a{text-decoration:none}
+.resource-grid h2 a:hover{text-decoration:underline}
+.chance-table{width:100%;border-collapse:collapse;margin:20px 0}
+.chance-table caption{text-align:left;font-weight:700;color:var(--muted)}
+.chance-table th,.chance-table td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.test-game{padding:clamp(14px,4vw,30px)}
+.game-result{text-align:center;font-weight:700;margin:0 0 18px;min-height:3.3em;display:grid;place-items:center}
+.pick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.8vw,14px)}
+.pick-card{appearance:none;position:relative;min-width:0;min-height:110px;aspect-ratio:5/8;border:2px solid #a58138;border-radius:12px;background:radial-gradient(ellipse at 50% 40%,#4a2e8d,#201044 65%);color:#f6d67d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font:inherit;padding:6px;cursor:pointer;box-shadow:inset 0 0 0 3px #241442,0 6px 14px #0004}
+.pick-card:not(:disabled):hover{border-color:#ffe49a;box-shadow:0 0 18px #f5c54250}
+.pick-card .face{font-size:clamp(25px,5vw,46px);line-height:1.2}
+.card-label{font-size:clamp(11px,2vw,14px);line-height:1.15}
+.pick-card:disabled{cursor:default;opacity:1}
+.pick-card.is-gold{background:radial-gradient(ellipse,#fff1a8,#d49a26 75%);color:#241442;border-color:#fff1a8;box-shadow:0 0 20px #f5c54255}
+.pick-card.is-picked{outline:3px solid #fff;outline-offset:2px}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px;text-align:center}
+.stats-grid div{background:#120a2e;border-radius:10px;padding:10px 3px}
+.stats-grid strong,.stats-grid span{display:block}
+.stats-grid strong{font-size:24px;color:var(--gold)}
+.stats-grid span{font-size:13px;color:var(--muted)}
+.game-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.game-actions button{font:inherit;font-weight:700;cursor:pointer}
+.game-actions .btn{border:0;margin:0}
+.game-actions .btn:disabled{opacity:.45;cursor:default}
+.secondary-btn{color:var(--text);background:transparent;border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(min-width:700px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.pick-card{min-height:92px}.pick-grid{gap:5px}.test-game{padding:10px}}
