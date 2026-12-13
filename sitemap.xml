@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://magisym.com/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://magisym.com/intuition-games/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://magisym.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://magisym.com/intuition-games/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://magisym.com/support.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://magisym.com/privacy.html</loc></url>
   <url><loc>https://magisym.com/terms.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://magisym.com/arcade/</loc></url>
+  <url><loc>https://magisym.com/intuition/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://magisym.com/intuition/exercises/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://magisym.com/intuition/intuition-vs-chance/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://magisym.com/intuition-test/</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>
