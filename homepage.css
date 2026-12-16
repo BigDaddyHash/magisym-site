@@ -1,0 +1,35 @@
+/* Corporate homepage only; existing product and resource styles remain unchanged. */
+.company-home .wrap{max-width:1120px}
+.company-home main{padding-top:0}
+.company-home nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.company-home nav a{margin:0}
+.company-home a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.company-home .skip{position:absolute;left:16px;top:-100px;background:var(--gold);color:#120a2e;padding:10px;z-index:10}
+.company-home .skip:focus{top:10px}
+.company-home .company-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:48px;padding:76px 0 56px}
+.company-home h1{font-size:clamp(2.5rem,5.8vw,4.5rem);line-height:1.04;letter-spacing:-.035em;max-width:720px}
+.company-home h2{font-size:clamp(1.75rem,3.5vw,2.5rem);line-height:1.17;margin:0 0 14px}
+.company-home .kicker{font-size:.78rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+.company-home .lead{margin:0;max-width:670px}
+.company-home .hero-art{display:grid;place-items:center;min-width:0;position:relative;isolation:isolate;padding:24px}
+.company-home .hero-art:before,.company-home .hero-art:after{content:"";position:absolute;z-index:-1;width:90%;aspect-ratio:1;border:1px solid #8a70b75c;border-radius:50%}
+.company-home .hero-art:after{width:74%;border-style:dashed;transform:rotate(20deg)}
+.company-home .magician{width:min(100%,240px);max-width:100%;margin:0}
+.company-home .actions{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;margin:22px 0 0}
+.company-home .actions .btn{margin:0}
+.company-home .section{padding:38px 0;border-top:1px solid var(--line)}
+.company-home .section p{max-width:820px}
+.company-home .portfolio{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.company-home .card{margin:0;min-width:0;padding:clamp(18px,3vw,30px)}
+.company-home .card h3{font:700 1.6rem/1.2 Georgia,serif;color:var(--text);margin:8px 0 12px}
+.company-home .product-heading{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.company-home .product-heading img{width:72px;height:72px;border-radius:16px}
+.company-home .shots{margin:18px 0 0;padding:8px 2px 14px;max-width:100%}
+.company-home .shots img{width:clamp(120px,17vw,180px)}
+.company-home .stores{justify-content:flex-start}
+.company-home .capabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 26px;padding-left:22px}
+.company-home .resource-links{display:flex;flex-wrap:wrap;gap:12px 24px;padding-left:0;list-style:none}
+.company-home .closing{text-align:center;padding:42px 0 0;border-top:1px solid var(--line)}
+.company-home .closing p{margin:auto}
+@media(max-width:760px){.company-home .company-hero{grid-template-columns:1fr;gap:16px;padding:42px 0 32px}.company-home .hero-art{padding:12px;max-width:330px;margin:auto;width:100%}.company-home .magician{width:175px}.company-home .portfolio{grid-template-columns:1fr}.company-home .capabilities{grid-template-columns:1fr 1fr}.company-home .section{padding:30px 0}}
+@media(max-width:420px){.company-home .capabilities{grid-template-columns:1fr}.company-home .stores a{font-size:15px;padding:12px 15px}.company-home nav a{white-space:normal}}
