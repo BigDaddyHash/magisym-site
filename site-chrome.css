@@ -1,0 +1,21 @@
+/* Shared site chrome: scoped so games and content retain their existing styles. */
+.ms-header,.ms-footer{box-sizing:border-box;background:#120a2e;color:#efe9ff;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:normal;text-shadow:none}
+.ms-header{display:block;padding:0;border-bottom:1px solid #3a2c74}
+.ms-header .ms-inner,.ms-footer .ms-inner{box-sizing:border-box;max-width:1120px;margin:0 auto;padding:12px 20px;min-width:0}
+.ms-header .ms-inner{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 24px;align-items:center}
+.ms-header .ms-brand{font:700 24px/1.2 Georgia,serif;letter-spacing:1px;text-decoration:none;color:#efe9ff;white-space:nowrap}
+.ms-header .ms-brand span{color:#f5c542}
+.ms-header .ms-nav,.ms-header .ms-utility,.ms-footer .ms-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-width:0;margin:0;padding:0}
+.ms-header .ms-nav{grid-column:1/-1;gap:4px 8px}
+.ms-header .ms-utility{justify-content:flex-end}
+.ms-header .ms-nav a,.ms-header .ms-utility a,.ms-footer .ms-links a{display:inline-flex;align-items:center;min-height:36px;padding:5px 8px;margin:0;color:#d7cbed;font:inherit;line-height:1.25;text-decoration:none;white-space:normal;border-radius:6px}
+.ms-header .ms-nav a{font-weight:650}
+.ms-header .ms-utility a{font-size:13px}
+.ms-header a:hover,.ms-footer a:hover{color:#f5c542;text-decoration:underline}
+.ms-header .ms-nav a[aria-current],.ms-header .ms-utility a[aria-current]{color:#f5c542;background:#2a1a56}
+.ms-header a:focus-visible,.ms-footer a:focus-visible{outline:3px solid #f5c542;outline-offset:2px}
+.ms-footer{display:block;padding:10px 0;border-top:1px solid #3a2c74;text-align:center}
+.ms-footer .ms-links{justify-content:center;gap:2px 8px}
+.ms-footer .ms-copy{font-size:13px;color:#b9addf;margin:6px 0}
+@media(max-width:580px){.ms-header .ms-inner,.ms-footer .ms-inner{padding:10px 14px}.ms-header .ms-inner{gap:6px 8px}.ms-header .ms-nav,.ms-header .ms-utility{gap:2px 4px}.ms-header .ms-nav a,.ms-header .ms-utility a{min-height:44px;padding:6px;font-size:13px}.ms-header .ms-brand{font-size:22px}.ms-footer .ms-links a{min-height:44px;font-size:13px}}
+@media(max-width:360px){.ms-header .ms-inner{grid-template-columns:1fr}.ms-header .ms-utility{justify-content:flex-start}}
