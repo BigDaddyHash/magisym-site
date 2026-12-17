@@ -1,0 +1,15 @@
+/* Creative Studio media only; no global navigation or game styling changes. */
+.livvy-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,18px);margin:24px 0}
+.livvy-gallery figure,.comet-shot{margin:0;min-width:0}
+.livvy-gallery img,.comet-shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-sizing:border-box}
+.livvy-gallery figcaption,.comet-shot figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+.comet-shot{max-width:780px;margin:18px 0}
+.studio-player{background:#160d33;border:1px solid var(--line);border-radius:14px;padding:clamp(14px,3vw,24px);margin:22px 0;max-width:720px;min-width:0}
+.studio-player label{display:block;font-weight:700;color:var(--gold);margin-bottom:8px}
+.studio-player select{box-sizing:border-box;display:block;width:100%;min-height:44px;font:inherit;color:var(--text);background:#241442;border:1px solid #9b8248;border-radius:8px;padding:8px 12px}
+.studio-player select:focus-visible,.studio-player audio:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.studio-player audio{display:block;width:100%;max-width:100%;margin-top:14px;color-scheme:dark}
+.studio-player .player-note{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.studio-player [role="status"]{margin-top:8px;color:var(--gold)}
+.studio-player [role="status"]:empty{display:none}
+@media(max-width:600px){.livvy-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.livvy-gallery figure:first-child{grid-column:1/-1}}
