@@ -1,0 +1,15 @@
+.reference{width:min(1020px,90%);margin:auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px 6%;color:var(--muted)}
+.reference .intro{grid-column:1/-1;border-bottom:1px solid var(--line);padding-bottom:32px}
+.reference h1{font-size:clamp(40px,7vw,72px);color:var(--text);margin:22px 0 12px}
+.reference .intro p{font-size:clamp(18px,2vw,22px);max-width:65ch;margin:0 0 16px;color:var(--text)}
+.reference nav{position:sticky;top:24px;align-self:start;display:grid;gap:12px}
+.reference nav a{margin:0;line-height:1.45}
+.reference nav a:hover,.reference nav a:focus{color:var(--gold);text-decoration:underline}
+.reference section{scroll-margin-top:24px;margin:0 0 32px;padding:0 0 26px;border-bottom:1px solid var(--line)}
+.reference h2{margin:0 0 18px;font-size:29px;line-height:1.2}
+.reference dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;margin:0}
+.reference dd{margin:0;color:var(--text)}
+.reference strong,.reference article{color:var(--text)}
+.reference li{margin-bottom:10px}
+.reference a{text-underline-offset:4px;overflow-wrap:anywhere}
+@media(max-width:760px){.reference{display:block;padding-top:28px}.reference nav{position:static;margin:24px 0 36px;display:flex;flex-wrap:wrap;gap:12px 20px}.reference nav strong{width:100%}.reference dl{gap:8px 16px}.reference h2{font-size:25px}}
